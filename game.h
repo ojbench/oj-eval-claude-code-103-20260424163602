@@ -1,31 +1,36 @@
 #ifndef GAME_H
 #define GAME_H
 
-#include <iostream>
 #include <vector>
 #include <string>
+#include <iostream>
 
-// Basic game interface - to be implemented based on actual problem requirements
-class Game {
+// GameController class based on compilation errors
+class GameController {
+private:
+    bool shuffle_mode_;
+    std::vector<int> draw_pile_;
+
 public:
-    Game() = default;
-    virtual ~Game() = default;
+    // Constructor taking shuffle_mode parameter
+    GameController(bool shuffle_mode) : shuffle_mode_(shuffle_mode) {}
 
-    // Placeholder functions - these should be implemented based on actual problem
-    virtual void processCommand(const std::string& command) = 0;
-    virtual void printState() const = 0;
+    // Method that returns drawPile() - based on loadCards(game_controller.drawPile())
+    std::vector<int>& drawPile() { return draw_pile_; }
+
+    // Other methods that might be needed
+    // ...
 };
 
-// Default implementation that does nothing
-class DefaultGame : public Game {
-public:
-    void processCommand(const std::string& command) override {
-        // Do nothing
-    }
+// Function declarations based on compilation errors
+void loadCards(std::vector<int>& drawPile) {
+    // Placeholder implementation
+    // In real implementation, this should load cards based on input
+}
 
-    void printState() const override {
-        // Do nothing
-    }
-};
+void processCommands(GameController& game) {
+    // Placeholder implementation
+    // In real implementation, this should process commands from input
+}
 
 #endif // GAME_H
