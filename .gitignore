@@ -1,0 +1,10 @@
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+code
+*.dSYM/
+build/
+*.out
+.DS_Store
